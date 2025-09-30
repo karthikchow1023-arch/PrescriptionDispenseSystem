@@ -1,0 +1,14 @@
+basePath: /api
+host: localhost:9000
+info:
+  contact: {}
+  description: API for managing prescriptions, medicines, and dispensing
+  title: Prescription Dispensing System API
+  version: "1.0"
+paths: {}
+securityDefinitions:
+  BearerAuth:
+    in: header
+    name: Authorization
+    type: apiKey
+swagger: "2.0"
